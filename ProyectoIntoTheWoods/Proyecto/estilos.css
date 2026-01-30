@@ -1,0 +1,166 @@
+/* - - - - - - > STYLE GENERAL DE TODAS LAS PAGINAS < - - - - - - */
+/* GENERALES */
+* {
+	margin: 0;
+    box-sizing: border-box;
+}
+body { 
+    background-image: url("./imagenes/BGinicio.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    transition: background-image 1s ease-in-out;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* - - - - - FOOTER - - - - - */
+.fin {
+	background-color: #01010e;
+	padding: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+#parrFin{
+    font-family:'Courier New', Courier, monospace;
+    color: rgb(147, 125, 245);
+}
+
+
+
+
+/*FORMATOS DE TEXTO */
+h1 {
+	font-family: "momo signature", serif;
+	text-align: center;
+    padding: 1% 12%;
+	color: rgb(32, 175, 32);
+    border-color: rgb(141, 253, 160);
+}
+
+h3 {
+    font-family: "edu SA Hand", serif;
+    font: normal;
+	text-align: center;
+    padding: 1% 10%;
+	color: rgb(117, 117, 117);
+}
+
+p {
+	font-family: "momo signature", serif;
+    font-size: large;
+	text-align: center;
+    padding: 1% 10%;
+	color: rgb(110, 109, 109);
+}
+a{
+    text-decoration: none !important;
+    color: white;
+}
+
+.CajaTexto {
+    background-color: rgba(2, 51, 2, 0.329);
+    padding: 30px;
+    margin: 20px;
+    border: 2px solid rgba(151, 253, 173, 0.342);
+    font-family: "momo signature", serif;
+    font-size: large;
+    text-align: center;
+    text-shadow: 1px 1px 2px black;
+}
+
+#parrFin{
+    font-size: small;
+}
+
+/*FORMATO DE BOTONES*/
+button{
+    background-color: rgb(2, 54, 75);
+    color: white;
+    font-family: "edu SA Hand";
+    font-size: medium;
+}
+
+.divBotones{
+    display: flex;
+    justify-content: center; /* Centra los botones horizontalmente */
+    gap: 20px;
+    margin-bottom: 20px;
+    flex: 1;
+}
+.Boton {
+    margin: 1% 45%;
+}
+
+.botonBin{
+    font-size: large;
+    text-align: center;
+    align-self:auto;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.botonBin:disabled {
+    opacity: 0.5;           
+    cursor: not-allowed;    
+    filter: grayscale(1);   
+}
+
+
+
+/* > > > > > > > > > > MEDIA QUERIES < < < < < < < < < < */
+@media (max-width: 992px) {
+    h1 {
+		font-size: 30px;
+		padding-left: 110px;
+	}
+
+    /*FORMATO DE BOTONES*/
+
+#divBotones{
+    align-items: center;
+    align-content: center;
+}
+.Boton {
+    background-color: rgb(2, 54, 75);
+    color: white;
+    font-family: "edu SA Hand";
+    font-size: medium;
+    margin: 1% 40%;
+}
+
+.botonBin{
+    margin: 10px 15%;
+}
+	
+}
+
+
+
+
+
+@media (max-width: 768px) {
+
+	h1 {
+		/**/font-size: 30px;
+		padding-left: 110px;
+	}
+
+	
+}
+
+
+
+
+
+@media (max-width: 576px) {
+	h1 {
+		/*font-size: 10px;*/
+		padding-left: 60px;
+	}
+
+
+}
